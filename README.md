@@ -67,6 +67,14 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 | 48 | [Solved problems: surface profiles](https://youtu.be/4XQ2cPqxKb8) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/48/) |
 | 49 | [Open channels on one page: the formula sheet](https://youtu.be/IvOG6X1CYwY) | formula sheet |
 
+## Videos: Hydrology playlist
+
+| No. | Video | Exercise page |
+|---|---|---|
+| 1 | [What is hydrology? Where the water comes from and how much reaches us](https://youtu.be/VY9lD4g6Wdc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/1/) |
+| 2 | [The water cycle in numbers: stores, flows and a catchment balance](https://youtu.be/gsVdtcq5gdA) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/2/) |
+| 3 | [Water demand, water scarcity and heavier storms in a warmer climate](https://youtu.be/kIDyqvVnSFI) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/3/) |
+
 ## Licence
 
 - Code, when added: MIT licence (see LICENSE).
