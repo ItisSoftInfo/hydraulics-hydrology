@@ -78,6 +78,11 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 | 5 | [Design storms from IDF curves: the alternating block method](https://youtu.be/gTqbhRZg3l4) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/5/) |
 | 6 | [Return period and risk over a design life](https://youtu.be/JS4wf6CHZcQ) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/6/) |
 | 7 | [Solved problems: rainfall and risk](https://youtu.be/ak2XKRtc3XY) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/7/) |
+| 8 | [Yearly maxima, plotting positions and probability paper](https://youtu.be/TMqwgI-7yCg) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/8/) |
+| 9 | [Fitting Gumbel and log-Pearson III to rainfall](https://youtu.be/1GUfdnkLuYg) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/9/) |
+| 10 | [IDF curves: build them, read them and fit the IDF formula](https://youtu.be/e_VF_kiN5o0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/10/) |
+| 11 | [Areal reduction factor: from one rain gauge to a whole catchment](https://youtu.be/KRbewQgX1EM) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/11/) |
+| 12 | [Solved problems: frequency and IDF](https://youtu.be/xYjSVIIX8Iw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/12/) |
 
 ## Licence
 
