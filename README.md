@@ -74,6 +74,10 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 | 1 | [What is hydrology? Where the water comes from and how much reaches us](https://youtu.be/VY9lD4g6Wdc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/1/) |
 | 2 | [The water cycle in numbers: stores, flows and a catchment balance](https://youtu.be/gsVdtcq5gdA) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/2/) |
 | 3 | [Water demand, water scarcity and heavier storms in a warmer climate](https://youtu.be/kIDyqvVnSFI) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/3/) |
+| 4 | [Rainfall depth and intensity: hyetographs and the worst minutes](https://youtu.be/B_e8jtT_yWw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/4/) |
+| 5 | [Design storms from IDF curves: the alternating block method](https://youtu.be/gTqbhRZg3l4) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/5/) |
+| 6 | [Return period and risk over a design life](https://youtu.be/JS4wf6CHZcQ) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/6/) |
+| 7 | [Solved problems: rainfall and risk](https://youtu.be/ak2XKRtc3XY) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/7/) |
 
 ## Licence
 
