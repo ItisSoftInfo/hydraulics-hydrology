@@ -83,6 +83,10 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 | 10 | [IDF curves: build them, read them and fit the IDF formula](https://youtu.be/e_VF_kiN5o0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/10/) |
 | 11 | [Areal reduction factor: from one rain gauge to a whole catchment](https://youtu.be/KRbewQgX1EM) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/11/) |
 | 12 | [Solved problems: frequency and IDF](https://youtu.be/xYjSVIIX8Iw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/12/) |
+| 13 | [Interception and depression storage: why light rain never runs off](https://youtu.be/pYI-8IrSt38) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/13/) |
+| 14 | [Infiltration and the Horton curve](https://youtu.be/Lfjvufutyyk) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/14/) |
+| 15 | [Excess rainfall and the phi index](https://youtu.be/jqlaHZrbOZc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/15/) |
+| 16 | [Solved problems: losses](https://youtu.be/ywv31Fie6iE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/16/) |
 
 ## Licence
 
