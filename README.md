@@ -69,6 +69,8 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 
 ## Videos: Hydrology playlist
 
+Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
+
 | No. | Video | Exercise page |
 |---|---|---|
 | 1 | [What is hydrology? Where the water comes from and how much reaches us](https://youtu.be/VY9lD4g6Wdc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/1/) |
