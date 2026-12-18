@@ -89,6 +89,11 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 14 | [Infiltration and the Horton curve](https://youtu.be/Lfjvufutyyk) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/14/) |
 | 15 | [Excess rainfall and the phi index](https://youtu.be/jqlaHZrbOZc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/15/) |
 | 16 | [Solved problems: losses](https://youtu.be/ywv31Fie6iE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/16/) |
+| 17 | [Drawing a catchment boundary from contours](https://youtu.be/ZUhMSed8StU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/17/) |
+| 18 | [Evaporation: pans and the Thornthwaite method](https://youtu.be/FTg6vDY2vMw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/18/) |
+| 19 | [Catchment water balance, snowmelt and climate charts](https://youtu.be/3zA0J03jWs8) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/19/) |
+| 20 | [Reservoir storage, month by month](https://youtu.be/WKRHQwjmT_g) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/20/) |
+| 21 | [Solved problems: catchments and storage](https://youtu.be/de3sQbYp-Ns) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/21/) |
 
 ## Licence
 
