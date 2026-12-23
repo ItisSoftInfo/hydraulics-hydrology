@@ -94,6 +94,10 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 19 | [Catchment water balance, snowmelt and climate charts](https://youtu.be/3zA0J03jWs8) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/19/) |
 | 20 | [Reservoir storage, month by month](https://youtu.be/WKRHQwjmT_g) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/20/) |
 | 21 | [Solved problems: catchments and storage](https://youtu.be/de3sQbYp-Ns) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/21/) |
+| 22 | [What paving a catchment does to runoff](https://youtu.be/rUOkEpl7H7c) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/22/) |
+| 23 | [Green infrastructure: rain gardens, swales, permeable paving and green roofs](https://youtu.be/nw28NB7Fcis) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/23/) |
+| 24 | [Green or grey drainage: whole-life costs](https://youtu.be/G5KMC56FoSc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/24/) |
+| 25 | [Solved problems: urban runoff](https://youtu.be/VYEidbQP6-A) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/25/) |
 
 ## Licence
 
