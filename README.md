@@ -98,6 +98,10 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 23 | [Green infrastructure: rain gardens, swales, permeable paving and green roofs](https://youtu.be/nw28NB7Fcis) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/23/) |
 | 24 | [Green or grey drainage: whole-life costs](https://youtu.be/G5KMC56FoSc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/24/) |
 | 25 | [Solved problems: urban runoff](https://youtu.be/VYEidbQP6-A) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/25/) |
+| 26 | [The rational method, Q = CiA](https://youtu.be/pZU1ulcXAik) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/26/) |
+| 27 | [Composite runoff coefficients](https://youtu.be/pPKp9xCNWK0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/27/) |
+| 28 | [Time of concentration](https://youtu.be/LfP1AzaA6fM) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/28/) |
+| 29 | [Solved problems: the rational method](https://youtu.be/lQDaW9STifc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/29/) |
 
 ## Licence
 
