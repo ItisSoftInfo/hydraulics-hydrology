@@ -110,6 +110,10 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 34 | [Design example: draining a car park](https://youtu.be/K4Brtyk_k8I) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/34/) |
 | 35 | [Design example: a catchment before and after a town](https://youtu.be/X8i0V9cJmuU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/35/) |
 | 36 | [Hydrology on one page: free formula sheet and a design checklist](https://youtu.be/DtRQNDk9oXo) | formula sheet |
+| 37 | [Measuring precipitation: rain gauges, and why they read low](https://youtu.be/cSGsLM0Iko4) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/37/) |
+| 38 | [Missing rainfall data: normal ratio and inverse distance](https://youtu.be/39hnby9YO6c) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/38/) |
+| 39 | [Thiessen polygons and isohyets: the average rain over a catchment](https://youtu.be/rs22vWzhgOU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/39/) |
+| 40 | [Solved problems: rainfall data](https://youtu.be/HH_1HcnjOU0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/40/) |
 
 ## Licence
 
