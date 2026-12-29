@@ -37,7 +37,7 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 | 17 | [Moving water over long distances: gravity, pumping and storage](https://youtu.be/ToNzWt4jz-E) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/17/) |
 | 18 | [Pumps in a pipeline: pump curve, system curve and the operating point](https://youtu.be/AgSi1HWtWlw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/18/) |
 | 19 | [Solved problems: meters, long mains and pumps](https://youtu.be/V9Qga0Q5flU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/19/) |
-| 20 | [Pipe flow on one page: the formula sheet](https://youtu.be/NmZ_ZIm5Ass) | formula sheet |
+| 20 | [Pipe flow on one page: the formula sheet](https://youtu.be/NmZ_ZIm5Ass) | [formula sheet](https://itissoftinfo.github.io/hydraulics-hydrology/pipe-flow-formula-sheet.pdf) |
 | 21 | [Open channel flow: free surface, kinds of flow and the hydraulic radius](https://youtu.be/w281EaOlcxY) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/21/) |
 | 22 | [Uniform flow in channels: the Chezy equation from a force balance](https://youtu.be/eclq9a7-eJU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/22/) |
 | 23 | [The Manning equation: roughness n, velocity, flow and normal depth](https://youtu.be/lRlOoUHpro0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/23/) |
@@ -66,7 +66,7 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLeF3q-cw13xY
 | 46 | [Controls and sketching the whole water surface](https://youtu.be/QRjIbxHAeKw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/46/) |
 | 47 | [Computing a surface profile step by step](https://youtu.be/EdtbJm13Qqw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/47/) |
 | 48 | [Solved problems: surface profiles](https://youtu.be/4XQ2cPqxKb8) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydraulics/48/) |
-| 49 | [Open channels on one page: the formula sheet](https://youtu.be/IvOG6X1CYwY) | formula sheet |
+| 49 | [Open channels on one page: the formula sheet](https://youtu.be/IvOG6X1CYwY) | [formula sheet](https://itissoftinfo.github.io/hydraulics-hydrology/open-channel-formula-sheet.pdf) |
 
 ## Videos: Hydrology playlist
 
@@ -109,11 +109,15 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 33 | [Solved problems: storm sewers](https://youtu.be/qo2dTtneiaE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/33/) |
 | 34 | [Design example: draining a car park](https://youtu.be/K4Brtyk_k8I) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/34/) |
 | 35 | [Design example: a catchment before and after a town](https://youtu.be/X8i0V9cJmuU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/35/) |
-| 36 | [Hydrology on one page: free formula sheet and a design checklist](https://youtu.be/DtRQNDk9oXo) | formula sheet |
+| 36 | [Hydrology on one page: free formula sheet and a design checklist](https://youtu.be/DtRQNDk9oXo) | [formula sheet](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology-formula-sheet.pdf) |
 | 37 | [Measuring precipitation: rain gauges, and why they read low](https://youtu.be/cSGsLM0Iko4) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/37/) |
 | 38 | [Missing rainfall data: normal ratio and inverse distance](https://youtu.be/39hnby9YO6c) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/38/) |
 | 39 | [Thiessen polygons and isohyets: the average rain over a catchment](https://youtu.be/rs22vWzhgOU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/39/) |
 | 40 | [Solved problems: rainfall data](https://youtu.be/HH_1HcnjOU0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/40/) |
+| 41 | [Groundwater and aquifers: the water table and Darcy's law](https://youtu.be/BsHJ4eExuK8) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/41/) |
+| 42 | [Steady flow to a well: drawdown and the pumping test](https://youtu.be/P8P1XNu_FP0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/42/) |
+| 43 | [Well losses and efficiency: the step-drawdown test](https://youtu.be/weGxZ0HuWuE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/43/) |
+| 44 | [Solved problems: groundwater and wells](https://youtu.be/Vzxv_vB9vUU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/44/) |
 
 ## Licence
 
