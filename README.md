@@ -102,6 +102,10 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 27 | [Composite runoff coefficients](https://youtu.be/pPKp9xCNWK0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/27/) |
 | 28 | [Time of concentration](https://youtu.be/LfP1AzaA6fM) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/28/) |
 | 29 | [Solved problems: the rational method](https://youtu.be/lQDaW9STifc) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/29/) |
+| 30 | [Storm sewer design 1: layout and design flows](https://youtu.be/RWnqUkjTAI8) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/30/) |
+| 31 | [Storm sewer design 2: pipe sizes](https://youtu.be/oL8ppnWJ32I) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/31/) |
+| 32 | [Gutters and inlets](https://youtu.be/SyrChYhKm4w) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/32/) |
+| 33 | [Solved problems: storm sewers](https://youtu.be/qo2dTtneiaE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/33/) |
 
 ## Licence
 
