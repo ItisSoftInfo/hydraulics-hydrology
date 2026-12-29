@@ -10,6 +10,7 @@ There is nothing to install or download. Change the yellow boxes and the results
 
 - [pipe-flow-formula-sheet.pdf](pipe-flow-formula-sheet.pdf)
 - [open-channel-formula-sheet.pdf](open-channel-formula-sheet.pdf)
+- [hydrology-formula-sheet.pdf](hydrology-formula-sheet.pdf)
 
 ## Videos: Hydraulics playlist
 
@@ -106,6 +107,9 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 31 | [Storm sewer design 2: pipe sizes](https://youtu.be/oL8ppnWJ32I) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/31/) |
 | 32 | [Gutters and inlets](https://youtu.be/SyrChYhKm4w) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/32/) |
 | 33 | [Solved problems: storm sewers](https://youtu.be/qo2dTtneiaE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/33/) |
+| 34 | [Design example: draining a car park](https://youtu.be/K4Brtyk_k8I) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/34/) |
+| 35 | [Design example: a catchment before and after a town](https://youtu.be/X8i0V9cJmuU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/35/) |
+| 36 | [Hydrology on one page: free formula sheet and a design checklist](https://youtu.be/DtRQNDk9oXo) | formula sheet |
 
 ## Licence
 
