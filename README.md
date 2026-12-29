@@ -122,4 +122,4 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 ## Licence
 
 - Code, when added: MIT licence (see LICENSE).
-- Exercise pages and formula sheets: Creative Commons Attribution 4.0 (CC BY 4.0): free to use, share and adapt, with credit to It is Soft Info.
+- Exercise pages and formula sheets: Creative Commons Attribution 4.0 (CC BY 4.0): free to use, share and adapt, with credit to **It is Soft Info**.
