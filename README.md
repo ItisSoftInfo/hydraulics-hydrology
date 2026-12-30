@@ -118,6 +118,9 @@ Playlist on YouTube: https://www.youtube.com/playlist?list=PLDIKsjUyeKzU
 | 42 | [Steady flow to a well: drawdown and the pumping test](https://youtu.be/P8P1XNu_FP0) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/42/) |
 | 43 | [Well losses and efficiency: the step-drawdown test](https://youtu.be/weGxZ0HuWuE) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/43/) |
 | 44 | [Solved problems: groundwater and wells](https://youtu.be/Vzxv_vB9vUU) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/44/) |
+| 45 | [The mass curve of a reservoir: storage from the Rippl diagram](https://youtu.be/cuBfHafbRGw) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/45/) |
+| 46 | [Infiltration indices: the phi index and the W index](https://youtu.be/_GbFc8oDR7M) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/46/) |
+| 47 | [Gumbel's method for flood peaks: the 100-year flood from a short record](https://youtu.be/axPeqx_sEKY) | [open](https://itissoftinfo.github.io/hydraulics-hydrology/hydrology/47/) |
 
 ## Licence
 
